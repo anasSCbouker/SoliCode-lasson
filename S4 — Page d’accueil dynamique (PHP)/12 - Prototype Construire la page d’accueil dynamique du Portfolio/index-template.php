@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anas Bouker</title>
+    <title>Anas Bouker | Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -39,7 +39,6 @@
 
         <section id="contact" class="contact">
             <h2>Contact</h2>
-            <p>Let's build something together.</p>
 
             <ul class="contact-list">
                 <li><a href="mailto:anasanasbouker@gmail.com">Email</a></li>
