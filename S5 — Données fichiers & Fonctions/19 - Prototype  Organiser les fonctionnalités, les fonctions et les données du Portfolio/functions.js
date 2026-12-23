@@ -1,22 +1,20 @@
-function countProjects(projects) {
+function countProjects(projects){
     let count = projects.length;
     return count;
 }
 
-function hasProjects(count) {
-    if (count > 0) {
+function hasProjects(count){
+    if (count > 0){
         return true;
     }
     return false;
 }
-
-function getTitle(count) {
+function getTitle(count){
     let exists = hasProjects(count);
-
-    if (exists == true) {
+    if(exists == true){
         return "Projects: " + count;
     }
-    return "No Projects";
+    return "No projects";
 }
 
 let projects = document.querySelectorAll(".cards article");
