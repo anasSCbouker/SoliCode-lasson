@@ -7,7 +7,8 @@ function get_projects() {
         return [];
     }
 
-    $projects = json_decode(file_get_contents($file), true);
+    $json = file_get_contents($file);
+    $projects = json_decode($json, true);
 
     if (is_array($projects)) {
         return $projects;
