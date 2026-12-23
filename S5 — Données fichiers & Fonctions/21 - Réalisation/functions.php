@@ -16,13 +16,3 @@ function get_data($name) {
 
     return [];
 }
-
-function get_record($records, $id) {
-    foreach ($records as $record) {
-        if ($record['id'] == $id) {
-            return $record;
-        }
-    }
-
-    return [];
-}
