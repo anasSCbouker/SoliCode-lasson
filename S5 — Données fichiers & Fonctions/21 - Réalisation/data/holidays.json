@@ -1,9 +1,9 @@
 [
     {
         "id": 1,
-        "name": "Winter Break",
+        "name": "Summer Break",
         "type": "School Holiday",
-        "start": "2026-12-28",
-        "end": "2027-01-03"
+        "start": "2027-06-01",
+        "end": "2027-09-01"
     }
 ]
