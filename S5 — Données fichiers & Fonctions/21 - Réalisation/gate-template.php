@@ -71,6 +71,6 @@
             </div>
         </div>
     </main>
-
+<script src="functions.js"></script>
 </body>
 </html>
