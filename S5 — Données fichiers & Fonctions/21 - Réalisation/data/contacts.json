@@ -1,5 +1,5 @@
 [
-    {"icon": "📍", "title": "Address", "value": "Beni Waryaghel, Tangier, Morocco"},
-    {"icon": "📧", "title": "Email", "value": "info@solicode.co"},
-    {"icon": "📞", "title": "Phone", "value": "+212 539 30 88 85"}
+    {"id": 1, "icon": "📍", "title": "Address", "value": "Beni Waryaghel, Tangier, Morocco"},
+    {"id": 2, "icon": "📧", "title": "Email", "value": "info@solicode.co"},
+    {"id": 3, "icon": "📞", "title": "Phone", "value": "+212 539 30 88 85"}
 ]
