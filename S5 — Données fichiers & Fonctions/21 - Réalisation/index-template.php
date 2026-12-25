@@ -40,7 +40,7 @@
             <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=900&h=650&fit=crop" alt="SoliCode Log">
             <div class="hero-caption">
                 <span class="cap-dot"></span>
-                <span>A secure official platform for affiliates — services access with an admin-issued account</span>
+                <span>SoliCode Tanger</span>
             </div>
         </div>
     </div>
