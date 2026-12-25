@@ -1,69 +1,65 @@
+
 [
     {
         "id": 1,
         "title": "1. Frontend & Integration",
-        "description": "UI/UX design, mockups, responsive integration, and interactive web applications.",
+        "description": "UI/UX design and responsive web applications.",
         "tags": [
-            "HTML5",
-            "CSS3 / SASS",
-            "JavaScript ES6+",
-            "Bootstrap / Tailwind",
-            "Vue.js / React"
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React"
         ]
     },
     {
         "id": 2,
         "title": "2. Backend & REST APIs",
-        "description": "Server architecture, object-oriented programming, secure API creation, and business logic.",
+        "description": "Server-side programming and API development.",
         "tags": [
-            "PHP / PDO",
-            "Laravel",
-            "Node.js / Express",
-            "RESTful APIs",
-            "JWT Authentication"
+            "PHP",
+            "JavaScript",
+            "SQL",
+            "REST APIs"
         ]
     },
     {
         "id": 3,
-        "title": "3. Databases (SQL / NoSQL)",
-        "description": "Relational modeling (Merise / UML), optimized querying, referential integrity, and transactions.",
+        "title": "3. Databases",
+        "description": "Database modeling and data management.",
         "tags": [
-            "MySQL / MariaDB",
-            "PostgreSQL",
-            "MongoDB",
-            "ACID Transactions"
+            "SQL",
+            "MySQL",
+            "PHP"
         ]
     },
     {
         "id": 4,
         "title": "4. Mobile Development",
-        "description": "Cross-platform mobile applications (Android & iOS) connected to APIs.",
+        "description": "Mobile application development.",
         "tags": [
-            "React Native",
-            "Flutter",
-            "Progressive Web Apps (PWA)"
+            "JavaScript",
+            "React",
+            "REST APIs"
         ]
     },
     {
         "id": 5,
         "title": "5. Tools & Agile Methods",
-        "description": "Collaborative version control, continuous integration, containerization, and agile management (Scrum).",
+        "description": "Version control and project management.",
         "tags": [
-            "Git & GitHub",
-            "Docker",
-            "Scrum / Kanban",
-            "CI/CD"
+            "Git",
+            "GitHub",
+            "Scrum"
         ]
     },
     {
         "id": 6,
         "title": "6. Soft Skills & Internship",
-        "description": "Professional communication, pitching, technical English, interview simulation, and a 6-month internship.",
+        "description": "Communication and teamwork.",
         "tags": [
             "Communication",
-            "IT English",
-            "6-Month Internship",
-            "Jobs & Entrepreneurship"
+            "GitHub",
+            "Scrum"
         ]
     }
 ]
