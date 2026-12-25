@@ -106,16 +106,6 @@ Result:
 | Frontend | HTML, JavaScript |
 | Backend | JavaScript, PHP |
 
-JavaScript belongs to both modules but is stored only once in GUIDE_TAGS.
-
-MODULE_TAG connects the two tables.
-
-```text
-GUIDE_MODULES  1 --- N  MODULE_TAG  N --- 1  GUIDE_TAGS
-```
-
-The primary key of MODULE_TAG is the combination of module_id and tag_id.
-
 ## JSON Sources
 
 | JSON file | Tables |
