@@ -116,4 +116,3 @@ Result:
 | holidays.json | HOLIDAY_TYPES, HOLIDAYS |
 | guide.json | GUIDE_MODULES, GUIDE_TAGS, MODULE_TAG |
 
-Note: The tables in the examples show only some rows and columns to explain the relationships.
