@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "icon": "🎓",
+        "label": "Expert Instructors"
+    },
+    {
+        "id": 2,
+        "icon": "💻",
+        "label": "Modern Equipment"
+    },
+    {
+        "id": 3,
+        "icon": "📋",
+        "label": "Practical Training"
+    },
+    {
+        "id": 4,
+        "icon": "🏆",
+        "label": "Certified Programs"
+    }
+]

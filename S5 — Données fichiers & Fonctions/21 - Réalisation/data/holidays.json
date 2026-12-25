@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "name": "Unity Day",
+        "days": "1",
+        "date": "Saturday, 31 October 2026",
+        "type": "national"
+    },
+    {
+        "id": 2,
+        "name": "Green March Day",
+        "days": "1",
+        "date": "Friday, 06 November 2026",
+        "type": "national"
+    },
+    {
+        "id": 3,
+        "name": "Independence Day",
+        "days": "1",
+        "date": "Wednesday, 18 November 2026",
+        "type": "national"
+    },
+    {
+        "id": 4,
+        "name": "First Term Break",
+        "days": "08",
+        "date": "Sunday, 06 Dec to Sunday, 13 Dec 2026",
+        "type": "school"
+    },
+    {
+        "id": 5,
+        "name": "New Year Day",
+        "days": "1",
+        "date": "Friday, 01 January 2027",
+        "type": "national"
+    },
+    {
+        "id": 6,
+        "name": "Independence Manifesto Day",
+        "days": "1",
+        "date": "Monday, 11 January 2027",
+        "type": "national"
+    },
+    {
+        "id": 7,
+        "name": "Amazigh New Year",
+        "days": "1",
+        "date": "Thursday, 14 January 2027",
+        "type": "national"
+    },
+    {
+        "id": 8,
+        "name": "Mid-Year Break",
+        "days": "08",
+        "date": "Sunday, 24 Jan to Sunday, 31 Jan 2027",
+        "type": "school"
+    },
+    {
+        "id": 9,
+        "name": "Eid al-Fitr",
+        "days": "03 or 04",
+        "date": "29 Ramadan to 02 Shawwal 1448",
+        "type": "religious"
+    },
+    {
+        "id": 10,
+        "name": "Second Term Break",
+        "days": "08",
+        "date": "Sunday, 21 Mar to Sunday, 28 Mar 2027",
+        "type": "school"
+    },
+    {
+        "id": 11,
+        "name": "Labour Day",
+        "days": "1",
+        "date": "Saturday, 01 May 2027",
+        "type": "national"
+    },
+    {
+        "id": 12,
+        "name": "Third Term Break",
+        "days": "08",
+        "date": "Sunday, 09 May to Sunday, 16 May 2027",
+        "type": "school"
+    },
+    {
+        "id": 13,
+        "name": "Eid al-Adha",
+        "days": "03",
+        "date": "09 to 11 Dhu al-Hijjah 1448",
+        "type": "religious"
+    },
+    {
+        "id": 14,
+        "name": "Islamic New Year",
+        "days": "1",
+        "date": "01 Muharram 1449",
+        "type": "religious"
+    }
+]

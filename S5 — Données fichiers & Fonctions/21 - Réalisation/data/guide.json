@@ -1,0 +1,69 @@
+[
+    {
+        "id": 1,
+        "title": "1. Frontend & Integration",
+        "description": "UI/UX design, mockups, responsive integration, and interactive web applications.",
+        "tags": [
+            "HTML5",
+            "CSS3 / SASS",
+            "JavaScript ES6+",
+            "Bootstrap / Tailwind",
+            "Vue.js / React"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "2. Backend & REST APIs",
+        "description": "Server architecture, object-oriented programming, secure API creation, and business logic.",
+        "tags": [
+            "PHP / PDO",
+            "Laravel",
+            "Node.js / Express",
+            "RESTful APIs",
+            "JWT Authentication"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "3. Databases (SQL / NoSQL)",
+        "description": "Relational modeling (Merise / UML), optimized querying, referential integrity, and transactions.",
+        "tags": [
+            "MySQL / MariaDB",
+            "PostgreSQL",
+            "MongoDB",
+            "ACID Transactions"
+        ]
+    },
+    {
+        "id": 4,
+        "title": "4. Mobile Development",
+        "description": "Cross-platform mobile applications (Android & iOS) connected to APIs.",
+        "tags": [
+            "React Native",
+            "Flutter",
+            "Progressive Web Apps (PWA)"
+        ]
+    },
+    {
+        "id": 5,
+        "title": "5. Tools & Agile Methods",
+        "description": "Collaborative version control, continuous integration, containerization, and agile management (Scrum).",
+        "tags": [
+            "Git & GitHub",
+            "Docker",
+            "Scrum / Kanban",
+            "CI/CD"
+        ]
+    },
+    {
+        "id": 6,
+        "title": "6. Soft Skills & Internship",
+        "description": "Professional communication, pitching, technical English, interview simulation, and a 6-month internship.",
+        "tags": [
+            "Communication",
+            "IT English",
+            "6-Month Internship",
+            "Jobs & Entrepreneurship"
+        ]
+    }
+]

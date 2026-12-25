@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "day_group": "mon_thu",
+        "name": "Session 1",
+        "time": "09:00 - 11:15",
+        "is_break": false
+    },
+    {
+        "id": 2,
+        "day_group": "mon_thu",
+        "name": "Break (20 min)",
+        "time": "11:15 - 11:35",
+        "is_break": true
+    },
+    {
+        "id": 3,
+        "day_group": "mon_thu",
+        "name": "Session 2",
+        "time": "11:35 - 13:50",
+        "is_break": false
+    },
+    {
+        "id": 4,
+        "day_group": "mon_thu",
+        "name": "Lunch Break (55 min)",
+        "time": "13:50 - 14:45",
+        "is_break": true
+    },
+    {
+        "id": 5,
+        "day_group": "mon_thu",
+        "name": "Session 3",
+        "time": "14:45 - 17:00",
+        "is_break": false
+    },
+    {
+        "id": 6,
+        "day_group": "friday",
+        "name": "Session 1",
+        "time": "08:00 - 09:55",
+        "is_break": false
+    },
+    {
+        "id": 7,
+        "day_group": "friday",
+        "name": "Break (10 min)",
+        "time": "09:55 - 10:05",
+        "is_break": true
+    },
+    {
+        "id": 8,
+        "day_group": "friday",
+        "name": "Session 2",
+        "time": "10:05 - 12:00",
+        "is_break": false
+    },
+    {
+        "id": 9,
+        "day_group": "friday",
+        "name": "Prayer & Lunch Break (2 hours)",
+        "time": "12:00 - 14:00",
+        "is_break": true
+    },
+    {
+        "id": 10,
+        "day_group": "friday",
+        "name": "Session 3",
+        "time": "14:00 - 16:00",
+        "is_break": false
+    }
+]
